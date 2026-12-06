@@ -5993,7 +5993,8 @@ function switchManagementStatsTab(tab, btn) {
 }
 
 function renderManagementStats() {
-  loadPaymentVerifierSummary();
+  // Payment-verifier data is admin-only; never call this API for public visitors.
+  if (isAdminUnlocked) loadPaymentVerifierSummary();
   const regs = (Array.isArray(registrations) ? registrations : []).filter(r => !isCompanionRegistrationRecord(r));
   const summary = (cloudSummary && typeof cloudSummary === 'object') ? cloudSummary : {};
   const money = v => {
@@ -6124,6 +6125,10 @@ function renderManagementStats() {
   }).join('');
 }
 async function loadPaymentVerifierSummary(){
+  // Guard against background/API requests on the public website.
+  if (!isAdminUnlocked) return;
+  const adminView=document.getElementById('adminUnlockedView');
+  if (adminView && adminView.style.display === 'none') return;
   const body=document.getElementById('payment-verifier-body');
   const live=document.getElementById('payment-verifier-live');
   if(!body || window._paymentVerifierLoading) return;
@@ -6157,10 +6162,13 @@ async function loadPaymentVerifierSummary(){
 }
 
 if(!window._paymentVerifierDashboardTimer){
+  // Admin-only refresh, once per minute (previously every 5 seconds for all visitors).
   window._paymentVerifierDashboardTimer=setInterval(()=>{
+    if (!isAdminUnlocked) return;
+    const adminView=document.getElementById('adminUnlockedView');
     const body=document.getElementById('payment-verifier-body');
-    if(body) loadPaymentVerifierSummary();
-  },5000);
+    if(adminView && adminView.style.display !== 'none' && body) loadPaymentVerifierSummary();
+  },60000);
 }
 
 async function volunteerAdminPost(payload) {
