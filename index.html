@@ -6,7 +6,7 @@
 <title>৫০ বছর পূর্তি উৎসব | মনসুর উদ্দিন বহুমুখী উচ্চ বিদ্যালয়</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;600;700;900&family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Cinzel:wght@700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;700;900&family=Noto+Sans+Bengali:wght@400;600;700&display=swap" rel="stylesheet">
 
 <style>
   :root {
@@ -30,7 +30,7 @@
 
   * { margin: 0; padding: 0; box-sizing: border-box; }
 
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: auto; }
 
   body {
     font-family: 'Noto Sans Bengali', sans-serif;
@@ -103,7 +103,7 @@
   nav {
     position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
     background: rgba(11,61,46,0.97);
-    backdrop-filter: blur(10px);
+    backdrop-filter: none;
     border-bottom: 1px solid rgba(200,150,12,0.3);
     padding: 0 2rem;
     display: flex; align-items: center; justify-content: space-between;
@@ -2645,10 +2645,10 @@
 .asset-retry{border:0;background:transparent;color:#b42318;text-decoration:underline;font:inherit;font-weight:700;cursor:pointer;padding:0 3px}
 </style>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
-<script src="https://unpkg.com/html5-qrcode" type="text/javascript"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script defer src="https://unpkg.com/html5-qrcode" type="text/javascript"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 </head>
 <body>
 
@@ -2679,7 +2679,7 @@
 <!-- NAV -->
 <nav id="navbar">
   <a href="#hero" class="brand">
-    <img src="images/School/logo50.jpg" alt="লোগো" style="width:42px;height:42px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px rgba(200,150,12,0.5);">
+    <img loading="lazy" src="images/School/logo50.jpg" alt="লোগো" style="width:42px;height:42px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px rgba(200,150,12,0.5);">
     <div class="brand-text"><span>৫০ বছর পূর্তি উৎসব ২০২৬</span><span>মনসুর উদ্দিন বহুমুখী উচ্চ বিদ্যালয়</span></div>
   </a>
   <div class="hamburger" id="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
@@ -2774,7 +2774,7 @@
     </div>
     <div class="about-grid">
       <div class="about-card founder-card">
-        <img class="founder-photo" src="images/School/Founder1.jpg" alt="প্রতিষ্ঠাতা জনাব মোঃ আবুল কাশেম মহোদয়" onerror="this.style.display='none';">
+        <img loading="lazy" class="founder-photo" src="images/School/Founder1.jpg" alt="প্রতিষ্ঠাতা জনাব মোঃ আবুল কাশেম মহোদয়" onerror="this.style.display='none';">
         <div class="founder-name">প্রতিষ্ঠাতা জনাব মোঃ আবুল কাশেম মহোদয়</div>
         <div class="founder-copy">
           <h3>প্রতিষ্ঠাতার প্রতি শ্রদ্ধাঞ্জলি</h3>
@@ -2845,7 +2845,7 @@
       <p class="section-sub">১৯৭৫ থেকে ২০২৬ — পাঁচ দশকের উল্লেখযোগ্য মাইলফলকসমূহ</p>
     </div>
     <div class="history-founder">
-        <img src="images/School/Founder2.jpg" alt="প্রতিষ্ঠাতা জনাব মোঃ আবুল কাশেম মহোদয়" onerror="this.style.display='none'">
+        <img loading="lazy" src="images/School/Founder2.jpg" alt="প্রতিষ্ঠাতা জনাব মোঃ আবুল কাশেম মহোদয়" onerror="this.style.display='none'">
         <div class="founder-name">প্রতিষ্ঠাতা জনাব মোঃ আবুল কাশেম মহোদয়</div>
         <div>
           <div class="hf-title">বিদ্যালয় প্রতিষ্ঠার গৌরবময় স্মৃতি</div>
@@ -3011,7 +3011,7 @@
         <div class="photo-upload-wrap">
           <div class="photo-preview-ring" id="photoRing" onclick="document.getElementById('photoFileInput').click()">
             <span class="ph-icon">📷</span>
-            <img id="photoPreviewImg" alt="প্রোফাইল ছবি">
+            <img loading="lazy" id="photoPreviewImg" alt="প্রোফাইল ছবি">
           </div>
           <div class="photo-upload-label">প্রোফাইল ছবি <span style="color:#c0392b">*</span> বাধ্যতামূলক<br>ক্লিক করে ছবি বেছে নিন</div>
           <button type="button" class="upload-btn" id="mainPhotoChooseBtn" onclick="document.getElementById('photoFileInput').click()">📁 ছবি নির্বাচন করুন</button><label style="display:flex;gap:8px;align-items:center;margin-top:8px"><input type="checkbox" id="reg-no-photo" onchange="toggleMainPhoto(this)"> ফটো দিতে চাইনা</label>
@@ -3026,7 +3026,7 @@
         </div>
         <div class="form-row">
           <div class="form-group">
-            <label>মোবাইল নম্বর <span>*</span></label>
+            <label>মোবাইল নম্বর (ঐচ্ছিক)</label>
             <input type="tel" class="form-control" id="reg-phone" placeholder="01XXXXXXXXX">
           </div>
           <div class="form-group">
@@ -3152,7 +3152,7 @@
         </div>
         <div class="form-row">
           <div class="form-group">
-            <label>Blood Group <span style="color:var(--red)">*</span></label>
+            <label>Blood Group (ঐচ্ছিক)</label>
             <select class="form-control" id="reg-blood-group">
               <option value="">Select Blood Group</option>
               <option value="A+">A+</option><option value="A-">A-</option>
@@ -3306,7 +3306,7 @@
     </div>
     <div class="web-team-grid">
         <article class="web-team-card">
-          <img class="web-team-photo" src="images/web/web1.jpg" alt="নাজমুল হক নয়ন" loading="lazy">
+          <img loading="lazy" class="web-team-photo" src="images/web/web1.jpg" alt="নাজমুল হক নয়ন" loading="lazy">
           <div class="web-team-name">নাজমুল হক নয়ন</div>
           <div class="web-team-batch">ব্যাচ- 2004</div>
           <div class="web-team-role">আহবায়ক</div>
@@ -3314,7 +3314,7 @@
           <a class="web-team-wa" href="https://wa.me/8801717060752" target="_blank" rel="noopener">💬 WhatsApp</a>
         </article>
         <article class="web-team-card">
-          <img class="web-team-photo" src="images/web/web13.jpg" alt="আবুল হাসান খান রাসেল" loading="lazy">
+          <img loading="lazy" class="web-team-photo" src="images/web/web13.jpg" alt="আবুল হাসান খান রাসেল" loading="lazy">
           <div class="web-team-name">আবুল হাসান খান রাসেল</div>
           <div class="web-team-batch">ব্যাচ- 2004</div>
           <div class="web-team-role"></div>
@@ -3322,7 +3322,7 @@
           <a class="web-team-wa" href="https://wa.me/8801964444309" target="_blank" rel="noopener">💬 WhatsApp</a>
         </article>   
         <article class="web-team-card">
-          <img class="web-team-photo" src="images/web/web14.jpg" alt="আবুল হাসান খান রাসেল" loading="lazy">
+          <img loading="lazy" class="web-team-photo" src="images/web/web14.jpg" alt="আবুল হাসান খান রাসেল" loading="lazy">
           <div class="web-team-name">মো:সেলিম খান</div>
           <div class="web-team-batch">ব্যাচ- 2005</div>
           <div class="web-team-role"></div>
@@ -3330,7 +3330,7 @@
           <a class="web-team-wa" href="https://wa.me/8801719137051" target="_blank" rel="noopener">💬 WhatsApp</a>
         </article>        
         <article class="web-team-card">
-          <img class="web-team-photo" src="images/web/web2.jpg" alt="মশিউর রহমান রবি" loading="lazy">
+          <img loading="lazy" class="web-team-photo" src="images/web/web2.jpg" alt="মশিউর রহমান রবি" loading="lazy">
           <div class="web-team-name">মশিউর রহমান রবি</div>
           <div class="web-team-batch">ব্যাচ- 2009</div>
           <div class="web-team-role"></div>
@@ -3338,7 +3338,7 @@
           <a class="web-team-wa" href="https://wa.me/8801763280101" target="_blank" rel="noopener">💬 WhatsApp</a>
         </article>
         <article class="web-team-card">
-          <img class="web-team-photo" src="images/web/web3.jpg" alt="মোঃ রবিন খান" loading="lazy">
+          <img loading="lazy" class="web-team-photo" src="images/web/web3.jpg" alt="মোঃ রবিন খান" loading="lazy">
           <div class="web-team-name">মোঃ রবিন খান</div>
           <div class="web-team-batch">ব্যাচ- 2011</div>
           <div class="web-team-role"></div>
@@ -3346,7 +3346,7 @@
           <a class="web-team-wa" href="https://wa.me/8801722720764" target="_blank" rel="noopener">💬 WhatsApp</a>
         </article>
         <article class="web-team-card">
-          <img class="web-team-photo" src="images/web/web4.jpg" alt="মোঃ রনি মৃধা" loading="lazy">
+          <img loading="lazy" class="web-team-photo" src="images/web/web4.jpg" alt="মোঃ রনি মৃধা" loading="lazy">
           <div class="web-team-name">মোঃ রনি মৃধা</div>
           <div class="web-team-batch">ব্যাচ- 2011</div>
           <div class="web-team-role"></div>
@@ -3354,7 +3354,7 @@
           <a class="web-team-wa" href="https://wa.me/8801780017821" target="_blank" rel="noopener">💬 WhatsApp</a>
         </article>
         <article class="web-team-card">
-          <img class="web-team-photo" src="images/web/web5.jpg" alt="হৃদয় মোল্লা" loading="lazy">
+          <img loading="lazy" class="web-team-photo" src="images/web/web5.jpg" alt="হৃদয় মোল্লা" loading="lazy">
           <div class="web-team-name">হৃদয় মোল্লা</div>
           <div class="web-team-batch">ব্যাচ- 2013</div>
           <div class="web-team-role">WEB ADMIN</div>
@@ -3362,7 +3362,7 @@
           <a class="web-team-wa" href="https://wa.me/8801831705868" target="_blank" rel="noopener">💬 WhatsApp</a>
         </article>
         <article class="web-team-card">
-          <img class="web-team-photo" src="images/web/web6.jpg" alt="মোঃ সজীবুর রহমান" loading="lazy">
+          <img loading="lazy" class="web-team-photo" src="images/web/web6.jpg" alt="মোঃ সজীবুর রহমান" loading="lazy">
           <div class="web-team-name">মোঃ সজীবুর রহমান</div>
           <div class="web-team-batch">ব্যাচ- 2013</div>
           <div class="web-team-role"></div>
@@ -3370,7 +3370,7 @@
           <a class="web-team-wa" href="https://wa.me/8801728270628" target="_blank" rel="noopener">💬 WhatsApp</a>
         </article>
         <article class="web-team-card">
-          <img class="web-team-photo" src="images/web/web7.jpg" alt="মোঃ রাহাত খান" loading="lazy">
+          <img loading="lazy" class="web-team-photo" src="images/web/web7.jpg" alt="মোঃ রাহাত খান" loading="lazy">
           <div class="web-team-name">মোঃ রাহাত খান</div>
           <div class="web-team-batch">ব্যাচ- 2013</div>
           <div class="web-team-role"></div>
@@ -3378,7 +3378,7 @@
           <a class="web-team-wa" href="https://wa.me/8801775702972" target="_blank" rel="noopener">💬 WhatsApp</a>
         </article>
         <article class="web-team-card">
-          <img class="web-team-photo" src="images/web/web8.jpg" alt="মোঃ ইয়াসিন মিয়া" loading="lazy">
+          <img loading="lazy" class="web-team-photo" src="images/web/web8.jpg" alt="মোঃ ইয়াসিন মিয়া" loading="lazy">
           <div class="web-team-name">মোঃ ইয়াসিন মিয়া</div>
           <div class="web-team-batch">ব্যাচ- 2013</div>
           <div class="web-team-role"></div>
@@ -3386,7 +3386,7 @@
           <a class="web-team-wa" href="https://wa.me/8801723868878" target="_blank" rel="noopener">💬 WhatsApp</a>
         </article>
         <article class="web-team-card">
-          <img class="web-team-photo" src="images/web/web9.jpg" alt="মোঃ শাহীদুর রহমান শোভন" loading="lazy">
+          <img loading="lazy" class="web-team-photo" src="images/web/web9.jpg" alt="মোঃ শাহীদুর রহমান শোভন" loading="lazy">
           <div class="web-team-name">মোঃ শাহীদুর রহমান শোভন</div>
           <div class="web-team-batch">ব্যাচ- 2013</div>
           <div class="web-team-role"></div>
@@ -3394,7 +3394,7 @@
           <a class="web-team-wa" href="https://wa.me/8801715212650" target="_blank" rel="noopener">💬 WhatsApp</a>
         </article>
         <article class="web-team-card">
-          <img class="web-team-photo" src="images/web/web10.jpg" alt="মোঃ রানা মিয়া" loading="lazy">
+          <img loading="lazy" class="web-team-photo" src="images/web/web10.jpg" alt="মোঃ রানা মিয়া" loading="lazy">
           <div class="web-team-name">মোঃ রানা মিয়া</div>
           <div class="web-team-batch">ব্যাচ- 2013</div>
           <div class="web-team-role"></div>
@@ -3402,7 +3402,7 @@
           <a class="web-team-wa" href="https://wa.me/8801787581725" target="_blank" rel="noopener">💬 WhatsApp</a>
         </article>
         <article class="web-team-card">
-          <img class="web-team-photo" src="images/web/web11.jpg" alt="মোঃ সাব্বির রহমান" loading="lazy">
+          <img loading="lazy" class="web-team-photo" src="images/web/web11.jpg" alt="মোঃ সাব্বির রহমান" loading="lazy">
           <div class="web-team-name">মোঃ সাব্বির রহমান</div>
           <div class="web-team-batch">ব্যাচ- 2014</div>
           <div class="web-team-role"></div>
@@ -3410,7 +3410,7 @@
           <a class="web-team-wa" href="https://wa.me/8801673747193" target="_blank" rel="noopener">💬 WhatsApp</a>
         </article>
         <article class="web-team-card">
-          <img class="web-team-photo" src="images/web/web12.jpg" alt="মোঃ সাঈমুর রহমান সাঈম" loading="lazy">
+          <img loading="lazy" class="web-team-photo" src="images/web/web12.jpg" alt="মোঃ সাঈমুর রহমান সাঈম" loading="lazy">
           <div class="web-team-name">মোঃ সাঈমুর রহমান সাঈম</div>
           <div class="web-team-batch">ব্যাচ- 2016</div>
           <div class="web-team-role"></div>
@@ -3418,7 +3418,7 @@
           <a class="web-team-wa" href="https://wa.me/8801721586767" target="_blank" rel="noopener">💬 WhatsApp</a>
         </article>
         <article class="web-team-card">
-          <img class="web-team-photo" src="images/web/web15.jpg" alt="রাফি মিয়া" loading="lazy">
+          <img loading="lazy" class="web-team-photo" src="images/web/web15.jpg" alt="রাফি মিয়া" loading="lazy">
           <div class="web-team-name">রাফি মিয়া</div>
           <div class="web-team-batch">ব্যাচ- 2016</div>
           <div class="web-team-role"></div>
@@ -3512,7 +3512,7 @@
           <div id="volunteerResult" class="volunteer-result" style="display:none;">
             <div class="verify-badge" id="verify-badge">UNVERIFIED</div>
             <div class="result-photo-wrap">
-              <img id="vol-result-photo" src="" alt="Participant Photo">
+              <img loading="lazy" id="vol-result-photo" src="" alt="Participant Photo">
               <div id="vol-result-photo-fallback">🧑</div>
             </div>
             <div class="result-info">
@@ -3747,7 +3747,7 @@
             <div class="cm-field"><label>Date of Birth</label><input id="cm-dob" type="date"></div>
             <div class="cm-field"><label>Blood Group *</label><select id="cm-blood"><option value="">Select</option><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>AB+</option><option>AB-</option><option>O+</option><option>O-</option></select></div>
           </div>
-          <div class="cm-photo-row"><img id="cm-photo-preview" alt="Companion photo preview"><div class="cm-field" style="flex:1"><label>Photograph (optional if opted out)</label><input id="cm-photo" type="file" accept="image/*"><small id="cm-photo-note" style="color:#68736c">No new photo selected — existing photo will be preserved.</small></div></div>
+          <div class="cm-photo-row"><img loading="lazy" id="cm-photo-preview" alt="Companion photo preview"><div class="cm-field" style="flex:1"><label>Photograph (optional if opted out)</label><input id="cm-photo" type="file" accept="image/*"><small id="cm-photo-note" style="color:#68736c">No new photo selected — existing photo will be preserved.</small></div></div>
           <label style="display:flex;align-items:center;gap:9px;font-size:.85rem;font-weight:700;margin-top:8px"><input id="cm-optout" type="checkbox" onchange="toggleCmPhotoPreference()"> ফটো দিতে চাইনা</label>
           <div class="cm-modal-actions"><button class="cm-action" onclick="closeCompanionEditor()">Cancel</button><button class="cm-action cm-primary" id="cm-save-btn" onclick="saveCompanionEditor()">Save Companion</button></div>
         </div>
@@ -4394,7 +4394,7 @@ function renderCompanionProfiles() {
         <div class="form-group"><label>Blood Group *</label><select class="form-control" data-c-blood><option value="">Select</option>${bloodOpts.map(v=>`<option ${prev.blood===v?'selected':''}>${v}</option>`).join('')}</select></div>
         <div class="form-group"><label>T-Shirt Size *</label><select class="form-control" data-c-shirt><option value="">Select</option>${shirtOpts.map(v=>`<option ${prev.tshirt===v?'selected':''}>${v}</option>`).join('')}</select></div>
       </div>
-      <div class="form-group"><label>Photograph</label><div class="companion-preupload-row"><img data-c-preview alt="Companion photo preview"><div class="companion-preupload-controls"><input type="file" accept="image/*" class="form-control" data-c-photo onchange="onCompanionPhotoSelected(this)"><div class="asset-upload-status" data-c-upload-status aria-live="polite"></div></div></div><label style="display:flex;gap:8px;align-items:center;margin-top:8px"><input type="checkbox" data-c-no-photo onchange="toggleCompanionPhoto(this)"> ফটো দিতে চাইনা</label><small style="color:#718076">সর্বোচ্চ ৪ MB। ছবি না দিতে চাইলে checkbox নির্বাচন করুন।</small></div>
+      <div class="form-group"><label>Photograph</label><div class="companion-preupload-row"><img loading="lazy" data-c-preview alt="Companion photo preview"><div class="companion-preupload-controls"><input type="file" accept="image/*" class="form-control" data-c-photo onchange="onCompanionPhotoSelected(this)"><div class="asset-upload-status" data-c-upload-status aria-live="polite"></div></div></div><label style="display:flex;gap:8px;align-items:center;margin-top:8px"><input type="checkbox" data-c-no-photo onchange="toggleCompanionPhoto(this)"> ফটো দিতে চাইনা</label><small style="color:#718076">সর্বোচ্চ ৪ MB। ছবি না দিতে চাইলে checkbox নির্বাচন করুন।</small></div>
     </div>`;
   }
   host.innerHTML=html;
@@ -4580,14 +4580,14 @@ async function submitRegistration() {
 
   // Phone: Bangladesh 01XXXXXXXXX (11 digits)
   const phoneClean = phone.replace(/[^0-9]/g, '');
-  if (!phoneClean || phoneClean.length !== 11 || !phoneClean.startsWith('01')) {
-    showToast('সঠিক মোবাইল নম্বর দিন (01XXXXXXXXX)।', 'error'); return;
+  if (phoneClean && (phoneClean.length !== 11 || !phoneClean.startsWith('01'))) {
+    showToast('মোবাইল নম্বর দিলে সঠিক নম্বর দিন (01XXXXXXXXX)।', 'error'); return;
   }
   if (!type) { showToast('পরিচয় নির্বাচন করুন।', 'error'); return; }
   if (!gender) { showToast('লিঙ্গ নির্বাচন করুন।', 'error'); return; }
   const bloodGroup = document.getElementById('reg-blood-group').value;
   const tshirtSize = document.getElementById('reg-tshirt-size').value;
-  if (!bloodGroup) { showToast('Blood Group নির্বাচন করুন।', 'error'); return; }
+
   if (!tshirtSize) { showToast('T-Shirt Size নির্বাচন করুন।', 'error'); return; }
   const dob = document.getElementById('reg-dob').value;
   const batch = document.getElementById('reg-batch').value;
@@ -4959,12 +4959,12 @@ let currentView = 'card';
 
 function getAvatar(r) {
   return r.photo
-    ? `<img src="${r.photo}" alt="${r.name}">`
+    ? `<img loading="lazy" src="${r.photo}" alt="${r.name}">`
     : `<span style="font-size:2rem">${avatarFallback[r.gender]||'🧑'}</span>`;
 }
 function getAvatarSmall(r) {
   return r.photo
-    ? `<img src="${r.photo}" alt="${r.name}" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">`
+    ? `<img loading="lazy" src="${r.photo}" alt="${r.name}" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">`
     : `<span style="font-size:1.2rem">${avatarFallback[r.gender]||'🧑'}</span>`;
 }
 
@@ -6913,7 +6913,7 @@ async function buildApplicationPDFData(reg){
       </div>
       <div class="pdf-title">নিবন্ধন আবেদনপত্র</div>
       <table class="pdf-grid">
-        <tr><td class="label">Registration ID</td><td class="value">${esc(reg.uniqueId)}</td><td class="label">Participant Type</td><td class="value">${esc(typeLabel)}</td><td class="pdf-photo-cell" rowspan="5"><img class="pdf-photo" id="pdf-photo-img" src="${photoSource||''}" alt=""></td></tr>
+        <tr><td class="label">Registration ID</td><td class="value">${esc(reg.uniqueId)}</td><td class="label">Participant Type</td><td class="value">${esc(typeLabel)}</td><td class="pdf-photo-cell" rowspan="5"><img loading="lazy" class="pdf-photo" id="pdf-photo-img" src="${photoSource||''}" alt=""></td></tr>
         <tr><td class="label">Name</td><td class="value" colspan="3">${esc(reg.name)}</td></tr>
         <tr><td class="label">Phone Number</td><td class="value">${esc(normalizeBDPhone(reg.phone))}</td><td class="label">Email</td><td class="value">${esc(reg.email)}</td></tr>
         <tr><td class="label">Blood Group</td><td class="value">${esc(reg.bloodGroup)}</td><td class="label">T-Shirt Size</td><td class="value">${esc(reg.tshirtSize)}</td></tr>
@@ -7377,7 +7377,7 @@ function renderSelectedCompanions(){
   summary.innerHTML=`<div><strong>${escapeHtml(cmSelectedMain.name)}</strong><div style="font-size:.8rem;color:#53645a">${escapeHtml(cmSelectedMain.uniqueId)} · ${escapeHtml(cmSelectedMain.phone||'')}</div><div style="font-size:.78rem;color:#53645a">Guest: ${Number(cmSelectedMain.guestCount)||0} · Child: ${Number(cmSelectedMain.childCount)||0}</div></div><div><strong>${cs.length}/${expected} Companion Records</strong><div style="font-size:.78rem;color:#53645a">Main registrant payment status: ${escapeHtml(cmSelectedMain.paymentVerificationStatus||'—')}</div></div>`;
   if(!cs.length){body.innerHTML='<tr><td colspan="9" style="text-align:center;padding:22px;color:#718078">এই Main Registrant-এর কোনো Companion নেই। Add New Companion চাপুন।</td></tr>';return;}
   body.innerHTML=cs.map((c,i)=>{
-    const complete=cmComplete(c), photo=c.photoUrl?`<img class="cm-avatar" src="${escapeHtml(c.photoUrl)}" alt="Photo">`:(c.photoOptOut?'<span>Opted out</span>':'<span style="color:#a66">Missing</span>');
+    const complete=cmComplete(c), photo=c.photoUrl?`<img loading="lazy" class="cm-avatar" src="${escapeHtml(c.photoUrl)}" alt="Photo">`:(c.photoOptOut?'<span>Opted out</span>':'<span style="color:#a66">Missing</span>');
     return `<tr><td>${i+1}</td><td><strong>${escapeHtml(c.uniqueId)}</strong></td><td>${escapeHtml(c.name||'—')}</td><td>${photo}</td><td>${escapeHtml(cmDateDisplay(c.dateOfBirth||c.dob))}</td><td>${escapeHtml(c.bloodGroup||'—')}</td><td>${escapeHtml(c.tshirtSize||'—')}</td><td><span class="cm-status ${complete?'':'warn'}">${complete?'Complete':'Incomplete'}</span></td><td><button class="cm-action" onclick="openCompanionEditor('${escapeJs(c.uniqueId)}')">✏️ Edit</button></td></tr>`;
   }).join('');
 }
